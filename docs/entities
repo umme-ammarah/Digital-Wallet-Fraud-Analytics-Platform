@@ -1,0 +1,49 @@
+# Digital Wallet System - Entities Description
+
+## 1. Users
+Stores all customers of the wallet system.
+Each user can create a wallet, send money, and receive money.
+
+## 2. Wallets
+Represents a digital wallet for each user.
+It stores balance and wallet status.
+
+## 3. Transactions
+Records all money transfers between wallets.
+This is the core table of the system.
+
+## 4. Merchants
+Stores business accounts that accept payments from users.
+
+## 5. Payments
+Represents payments made from users to merchants.
+
+## 6. KYC (Know Your Customer)
+Stores user identity verification data (CNIC, documents, status).
+
+## 7. FraudAlerts
+Stores suspicious or high-risk transactions detected by the system.
+
+## 8. LoginHistory
+Keeps record of user login activity for security monitoring.
+
+## 9. AuditLogs
+Tracks every important action done in the system (create, update, delete).
+
+## 10. TransactionTypes
+Defines types of transactions (Send Money, Receive Money, Topup, Payment).
+
+## 11. Cashback
+Stores cashback rewards given to users after transactions.
+
+## 12. Notifications
+Stores system messages sent to users (alerts, updates, warnings).
+
+## 13. SupportTickets
+Stores user complaints or support requests.
+
+## 14. Admins
+Stores admin users who manage the system.
+
+## 15. BlockedUsers
+Stores users who are blocked due to fraud or policy violations.
